@@ -1,3 +1,4 @@
+<!-- Internal note: comment delimiters use standard HTML syntax to remain hidden in rendered Markdown. -->
 Project Standard Operating Procedures (SOP)
 
 Project Overview
@@ -76,4 +77,3 @@ Contact @carolinastnkr via GitHub discussions
 ---
 
 Disclaimer: This repository is for research and documentation purposes only. It is not intended to provide legal advice.
-
