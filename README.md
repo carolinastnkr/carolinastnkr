@@ -64,6 +64,7 @@ Before submitting changes, verify:
 [ ] All references are properly cited.
 [ ] No personal or sensitive data is included.
 [ ] Code or documents follow the SOP guidelines.
+[ ] Summaries include facts that the magnitude is real.
 [ ] A brief explanation of relevance to asbestos and law is included.
 
 ---
@@ -76,4 +77,3 @@ Contact @carolinastnkr via GitHub discussions
 ---
 
 Disclaimer: This repository is for research and documentation purposes only. It is not intended to provide legal advice.
-
